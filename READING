@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IELTS Reading Practice - Business Partner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 20px; 
+      line-height: 1.6; 
+      background: #fdfdfd;
+      color: #2c3e50;
+    }
+    h1, h2, h3 { color: #2c3e50; }
+    audio { width: 100%; margin: 10px 0; }
+    .question { 
+      margin: 15px 0; 
+      padding: 10px; 
+      background: #f9f9f9; 
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+    .question select, 
+    .question input[type="text"] {
+      width: 100%;
+      max-width: 250px;
+      padding: 6px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1em;
+    }
+    button {
+      display: inline-block;
+      background: #3498db;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1em;
+      margin-top: 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover { background: #2980b9; }
+    .result { 
+      margin-top: 20px; 
+      padding: 15px; 
+      background: #fff; 
+      border: 1px solid #ccc; 
+      border-radius: 6px; 
+    }
+    .correct { color: green; font-weight: bold; }
+    .incorrect { color: red; font-weight: bold; }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      body { margin: 15px; font-size: 16px; }
+      h1 { font-size: 1.6em; }
+      h2, h3 { font-size: 1.3em; }
+      .question input[type="text"] { max-width: 100%; }
+      button { width: 100%; }
+    }
+    @media (max-width: 480px) {
+      body { margin: 10px; font-size: 15px; }
+      h1 { font-size: 1.4em; }
+      h2, h3 { font-size: 1.2em; }
+      .question { padding: 8px; }
+      button { padding: 10px; font-size: 0.95em; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>IELTS Reading Practice Test</h1>
+  <h2>Topic: Finding a Business Partner</h2>
+
+  <!-- Audio Player -->
+  <h3>Audio Player</h3>
+  <audio controls>
+    <source src="your-audio-file.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Reading Passage -->
+  <h3>Reading Passage</h3>
+  <p id="passage">
+    Starting a business can be both exciting and overwhelming. Many entrepreneurs consider whether they should begin their journey alone or find a partner to share the responsibilities. Having a partner can bring fresh ideas, complementary skills, and shared financial commitments. For example, one person may be good at developing products while the other focuses on marketing and customer relations. A strong partnership can accelerate growth by combining talents and resources. 
+
+    However, choosing the right partner requires careful thought. Trust and communication are crucial, as conflicts over money or decision-making can easily damage a business. It is important to align values and long-term goals. A partner who only cares about quick profits may clash with someone focused on sustainable growth. Written agreements about roles, equity, and responsibilities can reduce misunderstandings and protect the business if disagreements occur. 
+
+    Not every successful business requires a partnership. Some entrepreneurs prefer full control and flexibility, without having to negotiate every choice. Running a business alone can be faster for decision-making, though it may also bring heavier financial and emotional stress. On the other hand, with a partner, risks and stress are shared. 
+
+    In the end, deciding whether to work with a partner depends on personality, ambitions, and resources. Some of the world’s most recognized companies were started by partners who combined their strengths, while others grew through the vision of a single founder. What matters most is having clarity, commitment, and a realistic understanding of the challenges of entrepreneurship.
+  </p>
+
+  <!-- Quiz Part 1 -->
+  <h3>Part 1: True / False / Not Given</h3>
+  <form id="quizForm">
+    <div class="question">1. Every successful business must have at least two partners.<br>
+      <select name="q1">
+        <option value="">--Select--</option>
+        <option>True</option>
+        <option>False</option>
+        <option>Not Given</option>
+      </select>
+    </div>
+
+    <div class="question">2. Having a partner can help share financial responsibilities.<br>
+      <select name="q2">
+        <option value="">--Select--</option>
+        <option>True</option>
+        <option>False</option>
+        <option>Not Given</option>
+      </select>
+    </div>
+
+    <div class="question">3. The passage mentions that government policies encourage business partnerships.<br>
+      <select name="q3">
+        <option value="">--Select--</option>
+        <option>True</option>
+        <option>False</option>
+        <option>Not Given</option>
+      </select>
+    </div>
+
+    <div class="question">4. Conflicts over money are never a problem when choosing a partner.<br>
+      <select name="q4">
+        <option value="">--Select--</option>
+        <option>True</option>
+        <option>False</option>
+        <option>Not Given</option>
+      </select>
+    </div>
+
+    <div class="question">5. A partner always guarantees faster decision-making.<br>
+      <select name="q5">
+        <option value="">--Select--</option>
+        <option>True</option>
+        <option>False</option>
+        <option>Not Given</option>
+      </select>
+    </div>
+
+    <div class="question">6. Some of the world’s most famous businesses were started by partners.<br>
+      <select name="q6">
+        <option value="">--Select--</option>
+        <option>True</option>
+        <option>False</option>
+        <option>Not Given</option>
+      </select>
+    </div>
+
+    <!-- Quiz Part 2 -->
+    <h3>Part 2: Summary Completion</h3>
+    <p>
+      Finding the right business partner can provide <input type="text" name="q7" size="12"> skills and 
+      <input type="text" name="q8" size="12"> responsibilities. While one person may create products, the other may manage 
+      <input type="text" name="q9" size="12">. Still, difficulties can arise if partners disagree on 
+      <input type="text" name="q10" size="12"> or financial issues. Some entrepreneurs prefer to avoid partners to maintain 
+      <input type="text" name="q11" size="12"> and independence, although this can bring 
+      <input type="text" name="q12" size="12"> stress. Partnerships may help reduce 
+      <input type="text" name="q13" size="12">, but they also require 
+      <input type="text" name="q14" size="12"> and long-term goal alignment.
+    </p>
+
+    <button type="button" onclick="checkAnswers()">Submit Answers</button>
+  </form>
+
+  <!-- Results -->
+  <div id="results" class="result"></div>
+
+  <script>
+    function checkAnswers() {
+      const answers = {
+        q1: "False",
+        q2: "True",
+        q3: "Not Given",
+        q4: "False",
+        q5: "False",
+        q6: "True",
+        q7: "complementary",
+        q8: "shared financial",
+        q9: "marketing",
+        q10: "values",
+        q11: "full control",
+        q12: "emotional",
+        q13: "risks",
+        q14: "trust"
+      };
+
+      const explanations = {
+        q1: "False – The passage states not every business requires a partnership.",
+        q2: "True – It mentions that partners share financial commitments.",
+        q3: "Not Given – No information about government policies.",
+        q4: "False – It says conflicts over money can damage a business.",
+        q5: "False – Solo entrepreneurs may decide faster than with partners.",
+        q6: "True – It states some famous companies were started by partners.",
+        q7: "From text: 'complementary skills'.",
+        q8: "From text: 'shared financial commitments'.",
+        q9: "From text: 'marketing and customer relations'.",
+        q10: "From text: 'values and long-term goals'.",
+        q11: "From text: 'full control and flexibility'.",
+        q12: "From text: 'emotional stress'.",
+        q13: "From text: 'risks and stress are shared'.",
+        q14: "From text: 'trust and communication are crucial'."
+      };
+
+      let output = "<h3>Results</h3>";
+      let score = 0;
+      let total = Object.keys(answers).length;
+
+      for (let key in answers) {
+        let userAnswer = document.forms["quizForm"][key].value.trim().toLowerCase();
+        let correctAnswer = answers[key].toLowerCase();
+        if (userAnswer === correctAnswer) {
+          output += `<p><span class='correct'>${key.toUpperCase()}: Correct!</span> ${explanations[key]}</p>`;
+          score++;
+        } else {
+          output += `<p><span class='incorrect'>${key.toUpperCase()}: Incorrect.</span> Correct answer: <b>${answers[key]}</b>. ${explanations[key]}</p>`;
+        }
+      }
+
+      output += `<h4>Score: ${score} / ${total}</h4>`;
+      document.getElementById("results").innerHTML = output;
+    }
+  </script>
+</body>
+</html>
